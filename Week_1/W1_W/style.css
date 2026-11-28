@@ -1,0 +1,412 @@
+:root {
+  --bg: #111;
+  --surface: #1a1a1a;
+  --surface-alt: #222;
+  --ink: #fff;
+  --muted: #ccc;
+  --subtle: #888;
+  --border: #333;
+  --accent: #e62e2e;
+  --font-main: 'Oxanium', sans-serif;
+}
+
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg);
+  background-image: linear-gradient(rgba(17, 17, 17, 0.78), rgba(17, 17, 17, 0.78)), url("Background.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: var(--ink);
+  font-family: var(--font-main);
+  line-height: 1.7;
+}
+
+/* Header & Nav */
+.header {
+  background-color: rgba(26, 26, 26, 0.92);
+  padding: 20px 6%;
+  border-bottom: 1px solid var(--border);
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: var(--accent);
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+.nav_links {
+  list-style: none;
+}
+
+.nav_links a {
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.nav_links a:hover {
+  color: var(--accent);
+}
+
+/* Main Content */
+.content {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 40px 6% 100px;
+}
+
+section {
+  margin: 90px 0;
+}
+
+h2 {
+  font-size: 26px;
+  margin-bottom: 28px;
+  color: var(--accent);
+}
+
+/* Intro & About */
+.Intro {
+  margin-top: 60px;
+}
+
+.Intro h1 {
+  font-size: 44px;
+  margin-bottom: 18px;
+}
+
+.Intro p {
+  max-width: 780px;
+  font-size: 17px;
+  color: #ddd;
+}
+
+.Be_Intro {
+  background-color: rgba(26, 26, 26, 0.9);
+  padding: 36px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+
+.Be_Intro h3 {
+  font-size: 20px;
+  margin-bottom: 14px;
+}
+
+.Be_Intro p {
+  max-width: 850px;
+  color: #ddd;
+}
+
+/* Dashboard cards */
+.Dash_Sec {
+  max-width: 960px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.Dash_Sec h2 {
+  grid-column: 1 / -1;
+}
+
+.Dash_Card {
+  background-color: rgba(26, 26, 26, 0.9);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 24px;
+  min-height: 360px;
+}
+
+.Dash_Card:nth-of-type(2) {
+  background-image: linear-gradient(rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0.55)), url("Focus.png");
+  background-size: cover;
+  background-position: center 75%;
+  color: var(--bg);
+}
+
+.Atv_C {
+  order: -1;
+  margin-bottom: 10px;
+}
+
+.Dash_Card figure {
+  position: relative;
+  width: 84px;
+  margin-top: 12px;
+}
+
+.Dash_Card figcaption {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 12px;
+  width: 220px;
+}
+
+.Dash_Card figure img {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+
+.P_percent {
+  position: absolute;
+  top: 42px;
+  left: 42px;
+  transform: translate(-50%, -50%);
+  font-weight: bold;
+  font-size: 15px;
+  color: var(--ink);
+}
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 48px;
+  height: 26px;
+  margin-top: 16px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #444;
+  border-radius: 26px;
+  transition: 0.25s;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 20px;
+  width: 20px;
+  left: 3px;
+  bottom: 3px;
+  background-color: var(--ink);
+  border-radius: 50%;
+  transition: 0.25s;
+}
+
+.switch input:checked + .slider {
+  background-color: var(--accent);
+}
+
+.switch input:checked + .slider:before {
+  transform: translateX(22px);
+}
+
+.Focus audio {
+  width: 100%;
+  margin-top: 16px;
+  border-radius: 999px;
+  filter: invert(1);
+}
+
+.QuickNote p {
+  background-color: var(--bg);
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  height: 210px;
+  margin-top: 14px;
+}
+
+.Study_Prev video {
+  width: 100%;
+  max-height: 220px;
+  object-fit: cover;
+  object-position: right 20%;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background-color: var(--bg);
+  margin-top: 14px;
+  display: block;
+}
+
+/* Courses */
+.C_card {
+  background-color: rgba(26, 26, 26, 0.9);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.C_card img {
+  width: 100%;
+  height: 175px;
+  object-fit: cover;
+  display: block;
+}
+
+.Ccard_body {
+  padding: 24px;
+  flex: 1;
+}
+
+.Ccard_body h3 {
+  margin-bottom: 14px;
+  font-size: 20px;
+}
+
+.Ccard_body p {
+  font-size: 14px;
+  color: var(--muted);
+  margin-bottom: 22px;
+}
+
+.Ccard_link {
+  margin-top: auto;
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.Ccard_link:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+.footer {
+  background-color: rgba(26, 26, 26, 0.92);
+  border-top: 1px solid var(--border);
+  padding: 28px 6%;
+  margin-top: 60px;
+}
+
+.footer_content {
+  max-width: 1320px;
+  margin: 0 auto;
+}
+
+.footer_contact {
+  color: #ddd;
+  font-size: 14px;
+}
+
+
+/* For layout */
+.header nav {
+  max-width: 1320px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav_links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 36px;
+}
+
+.Dash_Card,
+.C_card,
+.Ccard_body {
+  display: flex;
+  flex-direction: column;
+}
+
+.Dash_Card {
+  justify-content: space-between;
+}
+
+.Dash_Card figure {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer_content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.footer_contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.Dash_Sec {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 36px;
+}
+
+/* For responsive */
+@media (max-width: 900px) {
+  .Dash_Sec {
+    max-width: 100%;
+  }
+
+  .Dash_Sec,
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+}
+
+@media (max-width: 600px) {
+  .header {
+    padding: 18px 5%;
+  }
+
+  .header nav {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .nav_links {
+    gap: 14px 22px;
+  }
+
+  .content {
+    padding: 28px 5% 70px;
+  }
+
+  section {
+    margin: 56px 0;
+  }
+
+  .Intro h1 {
+    font-size: 32px;
+  }
+
+  .Dash_Card {
+    min-height: 260px;
+  }
+
+  .Dash_Sec,
+  .gallery {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
